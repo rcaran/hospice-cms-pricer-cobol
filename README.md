@@ -251,5 +251,4 @@ Arquivos de saída: `RATEFILE` (`RECFM=FB, LRECL=315`) e relatório SAS (`RECFM=
 | Documento | Descrição |
 |-----------|-----------|
 | [docs/regras-negocio-HOSPR210-PricerModule.md](docs/regras-negocio-HOSPR210-PricerModule.md) | Regras de negócio detalhadas do HOSPR210 |
-| [docs/validacao-cobol-java.md](docs/validacao-cobol-java.md) | Validação COBOL × Java — status, cobertura, itens pendentes |
 | [test/README.md](test/README.md) | Guia do ambiente de teste local |
